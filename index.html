@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saharsh Kumar Singh — Math Enthusiast</title>
+    <meta name="description" content="Personal website of Saharsh Kumar Singh — 14-year-old math enthusiast, IOQM aspirant, and researcher from Patna, Bihar.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #f59e0b;
+            --deep-blue: #0f172a;
+            --math-bg: #0a0e1a;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--math-bg);
+            color: #e2e8f0;
+        }
+        .font-euler {
+            font-family: 'Playfair Display', serif;
+        }
+        .glow-gold {
+            text-shadow: 0 0 20px rgba(245, 158, 11, 0.3), 0 0 60px rgba(245, 158, 11, 0.1);
+        }
+        .glow-blue {
+            text-shadow: 0 0 20px rgba(59, 130, 246, 0.3), 0 0 60px rgba(59, 130, 246, 0.1);
+        }
+        .border-glow {
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(245, 158, 11, 0.1), 0 0 30px rgba(245, 158, 11, 0.05);
+        }
+        .math-pattern {
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(245, 158, 11, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(139, 92, 246, 0.03) 0%, transparent 50%);
+        }
+        .equation-text {
+            background: linear-gradient(135deg, #f59e0b, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .pi-decoration::after {
+            content: "π";
+            position: absolute;
+            font-size: 12rem;
+            opacity: 0.03;
+            font-family: 'Playfair Display', serif;
+            pointer-events: none;
+            bottom: -2rem;
+            right: 2rem;
+            transform: rotate(-8deg);
+        }
+        .hero-grid-bg {
+            background-image: 
+                linear-gradient(rgba(245, 158, 11, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(245, 158, 11, 0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        /* scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0e1a; }
+        ::-webkit-scrollbar-thumb { background: #f59e0b33; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f59e0b55; }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#0a0e1a]/80 backdrop-blur-lg border-b border-yellow-500/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <a href="#hero" class="text-xl sm:text-2xl font-bold tracking-tight" style="font-family:'Playfair Display',serif;">
+                    <span class="text-yellow-400">S</span><span class="text-slate-300">KS</span>
+                    <span class="text-xs align-super text-yellow-500/60 ml-1">∞</span>
+                </a>
+                <nav aria-label="Main navigation">
+                    <ul id="nav-list" class="flex items-center gap-1 sm:gap-2"></ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+
+        <!-- HERO -->
+        <section id="hero" class="relative min-h-screen flex items-center justify-center hero-grid-bg overflow-hidden pt-20">
+            <div class="absolute inset-0 math-pattern pointer-events-none"></div>
+            <div class="absolute top-20 left-10 text-7xl sm:text-9xl font-bold text-yellow-500/5 select-none font-euler">∑</div>
+            <div class="absolute bottom-20 right-10 text-7xl sm:text-9xl font-bold text-blue-500/5 select-none font-euler">∫</div>
+            <div class="absolute top-1/3 right-1/4 text-5xl sm:text-7xl font-bold text-purple-500/5 select-none font-euler">∞</div>
+            <div class="absolute bottom-1/4 left-1/5 text-4xl sm:text-6xl font-bold text-yellow-500/5 select-none font-euler">π</div>
+
+            <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+                <p class="text-yellow-400/80 text-sm sm:text-base tracking-[0.2em] uppercase mb-4 font-light">
+                    e<sup>iπ</sup> + 1 = 0 &nbsp;·&nbsp; The Universe in an Equation
+                </p>
+                <h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold mb-4 tracking-tight">
+                    <span class="text-slate-100 glow-gold">Saharsh Kumar</span>
+                    <br>
+                    <span class="text-yellow-400 glow-gold">Singh</span>
+                </h1>
+                <p class="text-lg sm:text-xl md:text-2xl text-slate-400 max-w-2xl mx-auto mb-6 font-light">
+                    <span class="equation-text font-semibold">14</span> · 
+                    <span class="equation-text font-semibold">Math Enthusiast</span> · 
+                    <span class="equation-text font-semibold">Researcher</span> · 
+                    <span class="equation-text font-semibold">IOQM Aspirant</span>
+                </p>
+                <p class="text-slate-500 text-sm sm:text-base max-w-xl mx-auto mb-8 italic">
+                    "Mathematics is the queen of sciences, and number theory is the queen of mathematics." 
+                    <span class="block text-yellow-500/60 not-italic text-xs mt-1">— Carl Friedrich Gauss</span>
+                </p>
+                <div class="flex flex-wrap justify-center gap-3 sm:gap-4">
+                    <a href="#about" class="px-6 py-3 bg-yellow-500/10 border border-yellow-500/30 rounded-full text-yellow-300 text-sm sm:text-base font-medium hover:bg-yellow-500/20 transition-all duration-300">About Me</a>
+                    <a href="#passion" class="px-6 py-3 bg-blue-500/10 border border-blue-500/30 rounded-full text-blue-300 text-sm sm:text-base font-medium hover:bg-blue-500/20 transition-all duration-300">My Passions</a>
+                    <a href="#research" class="px-6 py-3 bg-purple-500/10 border border-purple-500/30 rounded-full text-purple-300 text-sm sm:text-base font-medium hover:bg-purple-500/20 transition-all duration-300">Research</a>
+                </div>
+            </div>
+
+            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+                <svg class="w-6 h-6 text-yellow-500/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="relative py-20 sm:py-28 px-4">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12 sm:mb-16">
+                    <p class="text-yellow-500/60 text-xs sm:text-sm tracking-[0.2em] uppercase mb-2">About</p>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-100">Know Me</h2>
+                    <div class="w-16 h-0.5 bg-gradient-to-r from-yellow-500 to-blue-500 mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 sm:gap-12 items-center">
+                    <div class="relative">
+                        <img src="https://picsum.photos/500/600?random=101" alt="Saharsh Kumar Singh — math student from Patna" loading="lazy" class="rounded-2xl w-full object-cover border border-yellow-500/10 shadow-2xl shadow-yellow-500/5">
+                        <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-yellow-500/5 rounded-full border border-yellow-500/10 flex items-center justify-center text-3xl font-euler text-yellow-500/30">π</div>
+                    </div>
+                    <div class="space-y-5">
+                        <div id="about-details" class="space-y-4"></div>
+                        <div class="pt-2">
+                            <a href="#passion" class="inline-flex items-center gap-2 text-yellow-400 hover:text-yellow-300 transition-colors text-sm font-medium">
+                                Explore my passions
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute -top-20 -right-20 w-80 h-80 bg-yellow-500/5 rounded-full blur-3xl pointer-events-none"></div>
+        </section>
+
+        <!-- INSPIRATION (EULER) -->
+        <section id="inspiration" class="relative py-20 sm:py-28 px-4 bg-gradient-to-b from-transparent via-yellow-500/5 to-transparent">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12 sm:mb-16">
+                    <p class="text-yellow-500/60 text-xs sm:text-sm tracking-[0.2em] uppercase mb-2">Inspiration</p>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-100">The Great Euler</h2>
+                    <div class="w-16 h-0.5 bg-gradient-to-r from-yellow-500 to-blue-500 mx-auto mt-4"></div>
+                </div>
+                <div class="grid md:grid-cols-5 gap-8 sm:gap-12 items-center">
+                    <div class="md:col-span-2 flex justify-center">
+                        <div class="relative w-56 h-56 sm:w-64 sm:h-64 rounded-full overflow-hidden border-2 border-yellow-500/20 shadow-2xl shadow-yellow-500/10">
+                            <img src="https://picsum.photos/400/400?random=102" alt="Leonhard Euler — mathematical inspiration" loading="lazy" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-yellow-900/30 to-transparent"></div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-3 space-y-5">
+                        <h3 class="text-2xl sm:text-3xl font-bold text-slate-100 font-euler">Leonhard Euler</h3>
+                        <p class="text-slate-400 leading-relaxed">
+                            My greatest inspiration in mathematics. Euler's extraordinary intuition and prolific contributions 
+                            across every branch of mathematics — from graph theory to analysis, number theory to mechanics — 
+                            show what the human mind can achieve. His famous identity <span class="text-yellow-300 font-mono">e<sup>iπ</sup> + 1 = 0</span> 
+                            is poetry in mathematical form.
+                        </p>
+                        <p class="text-slate-500 text-sm italic">
+                            "He calculated without apparent effort, as men breathe, as eagles sustain themselves in the wind." 
+                            <span class="block text-yellow-500/60 not-italic mt-1">— François Arago on Euler</span>
+                        </p>
+                        <div id="euler-facts" class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PASSIONS / INTERESTS -->
+        <section id="passion" class="relative py-20 sm:py-28 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12 sm:mb-16">
+                    <p class="text-yellow-500/60 text-xs sm:text-sm tracking-[0.2em] uppercase mb-2">What I Love</p>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-100">Mathematical Passions</h2>
+                    <div class="w-16 h-0.5 bg-gradient-to-r from-yellow-500 to-blue-500 mx-auto mt-4"></div>
+                </div>
+                <div id="passion-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+            </div>
+            <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none"></div>
+        </section>
+
+        <!-- RESEARCH -->
+        <section id="research" class="relative py-20 sm:py-28 px-4 bg-gradient-to-b from-transparent via-purple-500/5 to-transparent">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12 sm:mb-16">
+                    <p class="text-purple-400/60 text-xs sm:text-sm tracking-[0.2em] uppercase mb-2">Research</p>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-100">Beyond the Fourth Degree</h2>
+                    <div class="w-16 h-0.5 bg-gradient-to-r from-yellow-500 to-purple-500 mx-auto mt-4"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 sm:gap-12 items-start">
+                    <div class="space-y-5">
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-100">
+                            <span class="text-purple-400">Solving</span> Equations of Degree &gt; 4
+                        </h3>
+                        <p class="text-slate-400 leading-relaxed">
+                            I am actively researching solutions for polynomial equations of degree greater than 4 — 
+                            a field that connects deeply with Galois theory, Abel's impossibility theorem, and 
+                            modern algebraic geometry. While general quintic equations have no closed-form radical 
+                            solutions, special families and numerical approaches offer rich avenues for exploration.
+                        </p>
+                        <div id="research-highlights" class="space-y-3"></div>
+                    </div>
+                    <div class="relative">
+                        <div class="bg-white/5 rounded-2xl p-6 sm:p-8 border border-purple-500/10 backdrop-blur-sm">
+                            <p class="text-xs text-purple-400/60 uppercase tracking-wider mb-3">Current Focus</p>
+                            <h4 class="text-lg font-semibold text-slate-100 mb-4">IOQM Preparation & Research</h4>
+                            <div id="research-topics" class="space-y-2"></div>
+                            <div class="mt-6 pt-4 border-t border-purple-500/10">
+                                <p class="text-slate-500 text-sm">
+                                    <span class="text-yellow-400">"</span>The further the spiritual evolution of mankind advances, 
+                                    the more certain it seems to me that the path to genuine religiosity does not lie through the 
+                                    fear of life, and the fear of death, and blind faith, but through striving after rational knowledge.<span class="text-yellow-400">"</span>
+                                </p>
+                                <p class="text-xs text-slate-600 mt-2">— Albert Einstein</p>
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 text-6xl text-purple-500/5 font-euler select-none">∂</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="relative py-20 sm:py-28 px-4">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12 sm:mb-16">
+                    <p class="text-blue-400/60 text-xs sm:text-sm tracking-[0.2em] uppercase mb-2">Education</p>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-100">My Journey</h2>
+                    <div class="w-16 h-0.5 bg-gradient-to-r from-yellow-500 to-blue-500 mx-auto mt-4"></div>
+                </div>
+                <div id="education-list" class="space-y-5 sm:space-y-6"></div>
+            </div>
+            <div class="absolute -top-20 -right-20 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none"></div>
+        </section>
+
+        <!-- QUOTE / MATH POEM -->
+        <section class="relative py-16 sm:py-24 px-4 bg-gradient-to-b from-transparent via-yellow-500/5 to-transparent">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="text-6xl text-yellow-500/10 font-euler mb-4">π</div>
+                <blockquote class="text-xl sm:text-2xl md:text-3xl font-light text-slate-300 leading-relaxed">
+                    "Mathematics is not about numbers, equations, computations, or algorithms: 
+                    it is about <span class="text-yellow-400 font-semibold">understanding</span>."
+                </blockquote>
+                <p class="text-slate-500 mt-4 text-sm">— William Paul Thurston</p>
+                <div class="mt-8 text-xs text-slate-600 font-mono tracking-wider">
+                    3.14159265358979323846264338327950288419716939937510...
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER / CONTACT -->
+        <footer class="relative py-12 sm:py-16 px-4 border-t border-yellow-500/10 bg-[#0a0e1a]/80">
+            <div class="max-w-5xl mx-auto">
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 mb-10">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-100 mb-3" style="font-family:'Playfair Display',serif;">
+                            <span class="text-yellow-400">S</span>KS
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">
+                            Saharsh Kumar Singh<br>
+                            Patna, Bihar, India<br>
+                            <span class="text-yellow-500/60">14 years · Math Forever</span>
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">Quick Links</h4>
+                        <ul id="footer-links" class="space-y-1.5"></ul>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">Math Mantra</h4>
+                        <p class="text-slate-500 text-sm italic leading-relaxed">
+                            "Numbers are the fingerprints of the universe. Every prime tells a story, every equation is a poem."
+                        </p>
+                    </div>
+                </div>
+                <div class="border-t border-yellow-500/5 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-slate-600">
+                    <p>© 2025 Saharsh Kumar Singh · Built with π and passion</p>
+                    <p class="font-mono tracking-wider">e<sup>iπ</sup> + 1 = 0</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        // ============================================================
+        //  DATA LAYER
+        // ============================================================
+
+        const navItems = [
+            { label: "About", href: "#about" },
+            { label: "Inspiration", href: "#inspiration" },
+            { label: "Passions", href: "#passion" },
+            { label: "Research", href: "#research" },
+            { label: "Education", href: "#education" }
+        ];
+
+        const aboutDetails = [
+            { icon: "🎂", label: "Age", value: "14 years" },
+            { icon: "📍", label: "From", value: "Patna, Bihar, India" },
+            { icon: "🏫", label: "Institute", value: "Allen Institute, Patna" },
+            { icon: "🎯", label: "Aspiration", value: "IOQM & beyond" },
+            { icon: "❤️", label: "Loves", value: "Primes, Numbers, Math" },
+            { icon: "📐", label: "Research", value: "Equations > 4th degree" }
+        ];
+
+        const eulerFacts = [
+            { fact: "Euler published over 800 papers" },
+            { fact: "Introduced f(x) notation" },
+            { fact: "e, π, i — all tied together" },
+            { fact: "Father of graph theory" },
+            { fact: "Most prolific mathematician ever" },
+            { fact: "Worked despite blindness" }
+        ];
+
+        const passions = [
+            {
+                title: "Prime Numbers",
+                desc: "The atoms of arithmetic — their mysterious distribution and the unsolved Riemann Hypothesis drive my curiosity.",
+                icon: "🔢",
+                color: "yellow"
+            },
+            {
+                title: "Number Theory",
+                desc: "From Fermat's Last Theorem to modular arithmetic — the purest form of mathematical beauty.",
+                icon: "🔮",
+                color: "blue"
+            },
+            {
+                title: "Algebraic Equations",
+                desc: "Exploring solutions beyond radicals — Galois theory, quintics, and the elegance of polynomial roots.",
+                icon: "📊",
+                color: "purple"
+            },
+            {
+                title: "Mathematical Analysis",
+                desc: "Limits, continuity, infinite series — Euler's playground. The rigor behind calculus.",
+                icon: "📈",
+                color: "green"
+            },
+            {
+                title: "Problem Solving",
+                desc: "IOQM, Olympiads, and beyond — every problem is a new universe waiting to be understood.",
+                icon: "🧠",
+                color: "orange"
+            },
+            {
+                title: "Mathematical History",
+                desc: "The story of ideas — from ancient Babylon to Euler to modern research — math is a living conversation.",
+                icon: "📜",
+                color: "red"
+            }
+        ];
+
+        const researchHighlights = [
+            "Exploring special families of quintic equations solvable by radicals",
+            "Studying Galois theory and its implications for higher-degree equations",
+            "Numerical methods for approximating roots of polynomials",
+            "Connections between symmetric polynomials and invariant theory"
+        ];
+
+        const researchTopics = [
+            "🔷 Galois Theory & Solvability",
+            "🔷 Quintic Equations & Bring Radicals",
+            "🔷 Polynomial Root Approximation",
+            "🔷 Algebraic Number Theory",
+            "🔷 IOQM Problem Solving Strategies"
+        ];
+
+        const educationItems = [
+            {
+                institution: "Allen Institute, Patna",
+                role: "Student — Mathematics Focus",
+                period: "Present",
+                desc: "Intensive preparation for IOQM and advanced mathematical training.",
+                color: "yellow"
+            },
+            {
+                institution: "Schooling — Patna, Bihar",
+                role: "Self-driven Mathematical Research",
+                period: "Ongoing",
+                desc: "Independent study of number theory, algebra, and analysis beyond the curriculum.",
+                color: "blue"
+            },
+            {
+                institution: "IOQM Aspirant",
+                role: "Indian Olympiad Qualifier in Mathematics",
+                period: "Target: 2025-26",
+                desc: "Dedicated preparation for one of India's most prestigious mathematical olympiads.",
+                color: "purple"
+            }
+        ];
+
+        // ============================================================
+        //  RENDER FUNCTIONS
+        // ============================================================
+
+        function renderNav(items) {
+            return items.map(i => `
+                <li>
+                    <a href="${i.href}" class="px-3 py-2 text-sm text-slate-400 hover:text-yellow-400 transition-colors rounded-lg hover:bg-yellow-500/5">${i.label}</a>
+                </li>
+            `).join("");
+        }
+
+        function renderAboutDetails(items) {
+            return items.map(i => `
+                <div class="flex items-start gap-3">
+                    <span class="text-lg">${i.icon}</span>
+                    <div>
+                        <span class="text-xs text-slate-500 uppercase tracking-wider">${i.label}</span>
+                        <p class="text-slate-200 font-medium">${i.value}</p>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderEulerFacts(items) {
+            return items.map(i => `
+                <div class="bg-white/5 rounded-lg px-3 py-2 text-xs sm:text-sm text-slate-300 border border-yellow-500/5">
+                    ${i.fact}
+                </div>
+            `).join("");
+        }
+
+        function renderPassions(items) {
+            const colorMap = {
+                yellow: "border-yellow-500/20 bg-yellow-500/5 hover:border-yellow-500/30",
+                blue: "border-blue-500/20 bg-blue-500/5 hover:border-blue-500/30",
+                purple: "border-purple-500/20 bg-purple-500/5 hover:border-purple-500/30",
+                green: "border-emerald-500/20 bg-emerald-500/5 hover:border-emerald-500/30",
+                orange: "border-orange-500/20 bg-orange-500/5 hover:border-orange-500/30",
+                red: "border-rose-500/20 bg-rose-500/5 hover:border-rose-500/30"
+            };
+            const dotMap = {
+                yellow: "bg-yellow-400",
+                blue: "bg-blue-400",
+                purple: "bg-purple-400",
+                green: "bg-emerald-400",
+                orange: "bg-orange-400",
+                red: "bg-rose-400"
+            };
+            return items.map(i => `
+                <article class="relative rounded-xl p-5 sm:p-6 border ${colorMap[i.color] || colorMap.yellow} card-hover transition-all duration-300 overflow-hidden">
+                    <div class="pi-decoration"></div>
+                    <div class="text-3xl mb-3">${i.icon}</div>
+                    <h3 class="text-lg font-semibold text-slate-100 mb-2">${i.title}</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">${i.desc}</p>
+                    <div class="mt-3 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full ${dotMap[i.color] || dotMap.yellow}"></span>
+                        <span class="text-xs text-slate-500">${i.color.charAt(0).toUpperCase() + i.color.slice(1)}</span>
+                    </div>
+                </article>
+            `).join("");
+        }
+
+        function renderResearchHighlights(items) {
+            return items.map(i => `
+                <div class="flex items-start gap-3 text-sm text-slate-400">
+                    <span class="text-yellow-500 mt-0.5">✦</span>
+                    <span>${i}</span>
+                </div>
+            `).join("");
+        }
+
+        function renderResearchTopics(items) {
+            return items.map(i => `
+                <div class="flex items-center gap-2 text-sm text-slate-300">
+                    <span class="text-purple-400">${i}</span>
+                </div>
+            `).join("");
+        }
+
+        function renderEducation(items) {
+            const colorBorder = {
+                yellow: "border-l-yellow-500",
+                blue: "border-l-blue-500",
+                purple: "border-l-purple-500"
+            };
+            return items.map(i => `
+                <div class="relative pl-6 sm:pl-8 border-l-2 ${colorBorder[i.color] || colorBorder.yellow} py-3">
+                    <div class="absolute -left-[9px] top-4 w-4 h-4 rounded-full bg-[#0a0e1a] border-2 ${colorBorder[i.color] || colorBorder.yellow}"></div>
+                    <span class="text-xs text-${i.color}-400/70 uppercase tracking-wider">${i.period}</span>
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-100 mt-1">${i.institution}</h3>
+                    <p class="text-sm text-${i.color}-300 font-medium">${i.role}</p>
+                    <p class="text-sm text-slate-400 mt-1 leading-relaxed">${i.desc}</p>
+                </div>
+            `).join("");
+        }
+
+        function renderFooterLinks(items) {
+            return items.map(i => `
+                <li>
+                    <a href="${i.href}" class="text-sm text-slate-500 hover:text-yellow-400 transition-colors">${i.label}</a>
+                </li>
+            `).join("");
+        }
+
+        // ============================================================
+        //  MOUNT
+        // ============================================================
+
+        document.getElementById("nav-list").innerHTML = renderNav(navItems);
+        document.getElementById("about-details").innerHTML = renderAboutDetails(aboutDetails);
+        document.getElementById("euler-facts").innerHTML = renderEulerFacts(eulerFacts);
+        document.getElementById("passion-grid").innerHTML = renderPassions(passions);
+        document.getElementById("research-highlights").innerHTML = renderResearchHighlights(researchHighlights);
+        document.getElementById("research-topics").innerHTML = renderResearchTopics(researchTopics);
+        document.getElementById("education-list").innerHTML = renderEducation(educationItems);
+        document.getElementById("footer-links").innerHTML = renderFooterLinks(navItems);
+
+        // ============================================================
+        //  EVENT DELEGATION — smooth scroll
+        // ============================================================
+
+        document.addEventListener("click", function(e) {
+            const link = e.target.closest("a[href^='#']");
+            if (!link) return;
+            e.preventDefault();
+            const target = document.querySelector(link.getAttribute("href"));
+            if (target) {
+                target.scrollIntoView({ behavior: "smooth" });
+            }
+        });
+
+        // ============================================================
+        //  PARALLAX TILT ON HERO (tiny touch)
+        // ============================================================
+
+        const hero = document.getElementById("hero");
+        if (hero) {
+            hero.addEventListener("mousemove", function(e) {
+                const rect = hero.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                const bg = hero.querySelector(".math-pattern");
+                if (bg) {
+                    bg.style.transform = `translate(${x * -10}px, ${y * -10}px)`;
+                }
+            });
+        }
+    </script>
+</body>
+</html>
